@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>h1b-slot-caller: what you set up, and what runs 24/7</title>
+<defs>
+  <marker id="head" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+    <path d="M0,0 L12,6 L0,12 Z" fill="#141414"/>
+  </marker>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2D63C8"/><stop offset="0.55" stop-color="#5E93E6"/><stop offset="1" stop-color="#B9D3F6"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="1160" fill="#ffffff"/>
+<text x="1570" y="42" font-size="14" font-weight="bold" text-anchor="end" fill="#5a5a5a" letter-spacing="3">SET UP · ONCE, ON YOUR COMPUTER · ABOUT 15 MIN</text>
+<rect x="25" y="50" width="270" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="39" y1="50" x2="39" y2="122" stroke="#C8823F" stroke-width="2"/>
+<line x1="281" y1="50" x2="281" y2="122" stroke="#C8823F" stroke-width="2"/>
+<text x="160.0" y="84.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">GitHub repo</text>
+<text x="160.0" y="106.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">public · h1b-slot-caller</text>
+<rect x="405.0" y="40" width="150" height="108" rx="8" fill="#e4e4e4" stroke="#4a4a4a" stroke-width="2.5"/>
+<rect x="416.0" y="51" width="128" height="82" rx="3" fill="url(#screen)" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="470" y="148" width="20" height="14" fill="#cfcfcf" stroke="#4a4a4a" stroke-width="2"/>
+<rect x="436" y="161" width="88" height="12" rx="5" fill="#dedede" stroke="#4a4a4a" stroke-width="2"/>
+<path d="M295,86 L402,86" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<circle cx="318" cy="67" r="12" fill="#1f1f1f"/>
+<text x="318" y="72" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="334" y="72" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">git clone</text>
+<g transform="translate(55,150)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16,58 L16,122 L70,122" fill="none" stroke="#5f5f5f" stroke-width="9"/>
+<path d="M44,122 L44,146 M20,148 L68,148" fill="none" stroke="#5f5f5f" stroke-width="8"/>
+<path d="M44,108 L92,112 L96,142 L110,144" fill="none" stroke="#5a4708" stroke-width="19"/>
+<path d="M44,108 L92,112 L96,142 L110,144" fill="none" stroke="#F4CB3B" stroke-width="13"/>
+<path d="M30,62 Q34,44 54,44 Q72,46 72,64 L66,114 L36,114 Z" fill="#F4CB3B" stroke="#5a4708" stroke-width="3"/>
+<path d="M58,62 L76,88 L102,80" fill="none" stroke="#5a4708" stroke-width="19"/>
+<path d="M58,62 L76,88 L102,80" fill="none" stroke="#F4CB3B" stroke-width="13"/>
+<circle cx="58" cy="20" r="18" fill="#F4CB3B" stroke="#5a4708" stroke-width="3"/>
+</g>
+<text x="110" y="328" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">You</text>
+<text x="110" y="352" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">needs git + Python 3.9+</text>
+<path d="M185,221 L338,221" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<circle cx="204" cy="202" r="12" fill="#1f1f1f"/>
+<text x="204" y="207" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="220" y="207" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">run setup</text>
+<text x="262" y="245" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">paste keys</text>
+<rect x="340" y="185" width="280" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="354" y1="185" x2="354" y2="257" stroke="#C8823F" stroke-width="2"/>
+<line x1="606" y1="185" x2="606" y2="257" stroke="#C8823F" stroke-width="2"/>
+<text x="480.0" y="219.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Your computer</text>
+<text x="480.0" y="241.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">python3 -m slotwatch setup</text>
+<text x="470" y="290" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">settings saved locally</text>
+<text x="470" y="311" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">keys never touch disk</text>
+<circle cx="790" cy="87" r="12" fill="#1f1f1f"/>
+<text x="790" y="92" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="808" y="92" font-size="13" font-weight="bold" text-anchor="start" fill="#5a5a5a" letter-spacing="3">ACCOUNTS YOU CREATE</text>
+<rect x="760" y="110" width="300" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="774" y1="110" x2="774" y2="182" stroke="#C8823F" stroke-width="2"/>
+<line x1="1046" y1="110" x2="1046" y2="182" stroke="#C8823F" stroke-width="2"/>
+<text x="910.0" y="144.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Twilio</text>
+<text x="910.0" y="166.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">phone number · SID · auth token</text>
+<rect x="760" y="230" width="300" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="774" y1="230" x2="774" y2="302" stroke="#C8823F" stroke-width="2"/>
+<line x1="1046" y1="230" x2="1046" y2="302" stroke="#C8823F" stroke-width="2"/>
+<text x="910.0" y="264.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Cloudflare</text>
+<text x="910.0" y="286.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">free account · API token</text>
+<rect x="760" y="350" width="300" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="774" y1="350" x2="774" y2="422" stroke="#C8823F" stroke-width="2"/>
+<line x1="1046" y1="350" x2="1046" y2="422" stroke="#C8823F" stroke-width="2"/>
+<text x="910.0" y="384.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Telegram or ntfy</text>
+<text x="910.0" y="406.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">optional · error messages</text>
+<path d="M758,146 L700,146" fill="none" stroke="#141414" stroke-width="2.4"/>
+<path d="M758,266 L700,266" fill="none" stroke="#141414" stroke-width="2.4"/>
+<path d="M758,386 L700,386" fill="none" stroke="#141414" stroke-width="2.4"/>
+<path d="M700,146 L700,386" fill="none" stroke="#141414" stroke-width="2.4"/>
+<path d="M700,221 L623,221" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="661" y="209" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">keys</text>
+<text x="40" y="420" font-size="13" font-weight="bold" text-anchor="start" fill="#5a5a5a" letter-spacing="3">YOUR STEPS</text>
+<circle cx="50" cy="447" r="12" fill="#1f1f1f"/>
+<text x="50" y="452" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="66" y="452" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Clone the repo</text>
+<circle cx="50" cy="477" r="12" fill="#1f1f1f"/>
+<text x="50" y="482" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="66" y="482" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Create Twilio + Cloudflare accounts</text>
+<circle cx="50" cy="507" r="12" fill="#1f1f1f"/>
+<text x="50" y="512" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="66" y="512" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Run setup, paste your keys</text>
+<circle cx="50" cy="537" r="12" fill="#1f1f1f"/>
+<text x="50" y="542" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="66" y="542" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Save the number as a favorite</text>
+<path d="M1301,93.5 L1301,204.5 A120.0,19.5 0 0 0 1541,204.5 L1541,93.5 A120.0,19.5 0 0 0 1301,93.5 Z" fill="#93CBF6" stroke="#2F7FC1" stroke-width="2"/>
+<ellipse cx="1421.0" cy="93.5" rx="120.0" ry="19.5" fill="#C3E2FB" stroke="#2F7FC1" stroke-width="2"/>
+<path d="M1283,111.5 L1283,222.5 A120.0,19.5 0 0 0 1523,222.5 L1523,111.5 A120.0,19.5 0 0 0 1283,111.5 Z" fill="#93CBF6" stroke="#2F7FC1" stroke-width="2"/>
+<ellipse cx="1403.0" cy="111.5" rx="120.0" ry="19.5" fill="#C3E2FB" stroke="#2F7FC1" stroke-width="2"/>
+<path d="M1265,129.5 L1265,240.5 A120.0,19.5 0 0 0 1505,240.5 L1505,129.5 A120.0,19.5 0 0 0 1265,129.5 Z" fill="#93CBF6" stroke="#2F7FC1" stroke-width="2"/>
+<ellipse cx="1385.0" cy="129.5" rx="120.0" ry="19.5" fill="#C3E2FB" stroke="#2F7FC1" stroke-width="2"/>
+<text x="1385.0" y="192.75" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">checkvisaslots.com</text>
+<text x="1385.0" y="214.75" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">public visa pages</text>
+<text x="1385" y="292" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">crowdsourced sightings</text>
+<text x="1385" y="313" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">one page per visa type</text>
+<text x="1385" y="334" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">read without a login</text>
+<line x1="30" y1="592" x2="1570" y2="592" stroke="#b9b9b9" stroke-width="2" stroke-dasharray="3 7"/>
+<text x="1570" y="635" font-size="14" font-weight="bold" text-anchor="end" fill="#5a5a5a" letter-spacing="3">RUNS 24/7 · EVERY MINUTE</text>
+<rect x="40" y="662" width="870" height="470" rx="14" fill="#FFF9F2" stroke="#C8823F" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="62" y="692" font-size="13" font-weight="bold" text-anchor="start" fill="#9a5f24" letter-spacing="3">YOUR CLOUDFLARE ACCOUNT · FREE PLAN</text>
+<text x="62" y="714" font-size="14" font-weight="normal" text-anchor="start" fill="#555555">keeps running with your computer off</text>
+<path d="M590,257 L700,828" fill="none" stroke="#141414" stroke-width="2.4" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="660" y="505" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">setup deploys code, keys</text>
+<text x="660" y="525" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">and the 1-minute schedule</text>
+<text x="660" y="545" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">status and logs come back</text>
+<rect x="80" y="735" width="260" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="94" y1="735" x2="94" y2="807" stroke="#C8823F" stroke-width="2"/>
+<line x1="326" y1="735" x2="326" y2="807" stroke="#C8823F" stroke-width="2"/>
+<text x="210.0" y="769.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Cron Trigger</text>
+<text x="210.0" y="791.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">every minute</text>
+<path d="M340,782 L538,855" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="405" y="788" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">starts a run</text>
+<rect x="540" y="830" width="320" height="84" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="554" y1="830" x2="554" y2="914" stroke="#C8823F" stroke-width="2"/>
+<line x1="846" y1="830" x2="846" y2="914" stroke="#C8823F" stroke-width="2"/>
+<text x="700.0" y="870.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#141414">Python Worker</text>
+<text x="700.0" y="892.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">worker.py · slotwatch/core.py</text>
+<path d="M85,885.6 L85,974.4 A125.0,15.600000000000001 0 0 0 335,974.4 L335,885.6 A125.0,15.600000000000001 0 0 0 85,885.6 Z" fill="#93CBF6" stroke="#2F7FC1" stroke-width="2"/>
+<ellipse cx="210.0" cy="885.6" rx="125.0" ry="15.600000000000001" fill="#C3E2FB" stroke="#2F7FC1" stroke-width="2"/>
+<text x="210.0" y="935.8" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Workers KV</text>
+<text x="210.0" y="957.8" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">what it has seen</text>
+<path d="M538,895 L337,895" fill="none" stroke="#141414" stroke-width="2.4" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="438" y="883" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">state</text>
+<text x="438" y="919" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">seen · calls</text>
+<text x="210" y="1022" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">last sighting per post,</text>
+<text x="210" y="1043" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">so old slots never ring</text>
+<rect x="540" y="1040" width="320" height="70" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="554" y1="1040" x2="554" y2="1110" stroke="#C8823F" stroke-width="2"/>
+<line x1="846" y1="1040" x2="846" y2="1110" stroke="#C8823F" stroke-width="2"/>
+<text x="700.0" y="1073.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#141414">Secrets + settings</text>
+<text x="700.0" y="1095.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">Twilio keys · visa types · posts</text>
+<path d="M700,1038 L700,916" fill="none" stroke="#141414" stroke-width="2.4" stroke-dasharray="9 7" marker-end="url(#head)"/>
+<path d="M850,828 L1262,230" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="1076" y="520" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">reads each page</text>
+<text x="1076" y="540" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">on every run</text>
+<rect x="1010" y="836" width="290" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="1024" y1="836" x2="1024" y2="908" stroke="#C8823F" stroke-width="2"/>
+<line x1="1286" y1="836" x2="1286" y2="908" stroke="#C8823F" stroke-width="2"/>
+<text x="1155.0" y="870.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Your Twilio number</text>
+<text x="1155.0" y="892.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">voice call · SMS</text>
+<path d="M862,872 L1008,872" fill="none" stroke="#141414" stroke-width="2.4" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="935" y="860" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">places the call</text>
+<text x="935" y="896" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">call outcome</text>
+<g transform="translate(1530,790) scale(-1,1)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16,58 L16,122 L70,122" fill="none" stroke="#5f5f5f" stroke-width="9"/>
+<path d="M44,122 L44,146 M20,148 L68,148" fill="none" stroke="#5f5f5f" stroke-width="8"/>
+<path d="M44,108 L92,112 L96,142 L110,144" fill="none" stroke="#5c0d0d" stroke-width="19"/>
+<path d="M44,108 L92,112 L96,142 L110,144" fill="none" stroke="#E03B3B" stroke-width="13"/>
+<path d="M30,62 Q34,44 54,44 Q72,46 72,64 L66,114 L36,114 Z" fill="#E03B3B" stroke="#5c0d0d" stroke-width="3"/>
+<path d="M58,62 L76,88 L102,80" fill="none" stroke="#5c0d0d" stroke-width="19"/>
+<path d="M58,62 L76,88 L102,80" fill="none" stroke="#E03B3B" stroke-width="13"/>
+<circle cx="58" cy="20" r="18" fill="#E03B3B" stroke="#5c0d0d" stroke-width="3"/>
+</g>
+<text x="1475" y="968" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">You (phone)</text>
+<path d="M1302,872 L1412,872" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="1357" y="841" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">rings you,</text>
+<text x="1357" y="860" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">reads posts 3×</text>
+<rect x="1010" y="680" width="290" height="72" fill="#FCDCB8" stroke="#C8823F" stroke-width="2"/>
+<line x1="1024" y1="680" x2="1024" y2="752" stroke="#C8823F" stroke-width="2"/>
+<line x1="1286" y1="680" x2="1286" y2="752" stroke="#C8823F" stroke-width="2"/>
+<text x="1155.0" y="714.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#141414">Error messages</text>
+<text x="1155.0" y="736.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#333">Telegram · ntfy · SMS</text>
+<path d="M862,846 L1008,734" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="945" y="812" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">on problems</text>
+<path d="M1302,716 L1475,716 L1475,786" fill="none" stroke="#141414" stroke-width="2.4" marker-end="url(#head)"/>
+<text x="1388" y="704" font-size="15" font-weight="normal" text-anchor="middle" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">texts you</text>
+<circle cx="1336" cy="1000" r="12" fill="#1f1f1f"/>
+<text x="1336" y="1005" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="1352" y="1005" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">save the number as a</text>
+<text x="1352" y="1025" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">favorite, so it rings through</text>
+<text x="1352" y="1045" font-size="15" font-weight="normal" text-anchor="start" fill="#141414" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Do Not Disturb</text>
+</svg>
