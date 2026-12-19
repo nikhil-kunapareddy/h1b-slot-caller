@@ -1,0 +1,21 @@
+# Your settings: phone numbers and account IDs (no secrets, but personal)
+slotwatch.config.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tools
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
