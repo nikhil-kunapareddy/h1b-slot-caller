@@ -17,8 +17,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
-- CI (lint and tests on Python 3.9 to 3.13, plus a daily check against the live site), docs with an architecture
-  diagram, MIT license, contributing guide and security policy.
+- CI (lint and tests on Python 3.9 to 3.13), docs with an architecture diagram, MIT license, contributing guide
+  and security policy.
 
 ## [2.0.0] - 2026-12-07
 

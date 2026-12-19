@@ -4,10 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    # Daily. The tests read the live checkvisaslots pages, so this run fails when the site's
-    # layout changes, usually before your deployed watcher has missed anything.
-    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,8 +32,11 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        python: ["3.10", "3.11", "3.12", "3.13"]
         include:
+          # 3.9 is what macOS ships; the newest Ubuntu runner no longer offers it.
+          - os: ubuntu-24.04
+            python: "3.9"
           - os: macos-latest
             python: "3.13"
     steps:
@@ -45,5 +44,5 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
-      - name: Unit tests (standard library only, no deploy, no real calls)
+      - name: Unit tests (saved sample pages, no deploy, no real calls)
         run: python -m unittest discover tests -v

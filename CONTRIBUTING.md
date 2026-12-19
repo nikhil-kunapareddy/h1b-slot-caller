@@ -16,9 +16,10 @@ python -m unittest discover tests   # about 3 seconds
 ruff check . && ruff format .
 ```
 
-CI runs the same on every push and pull request, on Python 3.9 to 3.13. The tests read the live checkvisaslots
-pages once, then replay them offline: no deploy, no real calls. If they fail with "no slot rows found", the site's
-layout has changed and `parse_slots` in `slotwatch/core.py` needs updating.
+CI runs the same on every push and pull request, on Python 3.9 to 3.13. The tests use trimmed sample pages in
+`tests/fixtures/` (the site blocks GitHub's runners): no deploy, no real calls. Run them against the live site with
+`SLOTWATCH_LIVE=1 python -m unittest discover tests`. If that fails with "no slot rows found", the site's layout has
+changed: update `parse_slots` in `slotwatch/core.py` and the samples.
 
 ## Layout
 
