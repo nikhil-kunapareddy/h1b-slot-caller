@@ -1,7 +1,7 @@
 """Local tests for the watcher logic: no Cloudflare deploy, no real calls or messages.
 
-Reads the live checkvisaslots pages once, then replays them through run_check with a
-fake KV store and DRY_RUN, so Twilio and the message channels are never contacted.
+Replays saved checkvisaslots pages (tests/samples.py; SLOTWATCH_LIVE=1 for the live site)
+through run_check with a fake KV store and DRY_RUN, so nothing outside is contacted.
 
 Run from the repo root:  python3 -m unittest discover tests -v
 """
@@ -13,13 +13,11 @@ import os
 import re
 import sys
 import unittest
-import urllib.request
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from slotwatch.core import (  # noqa: E402
-    USER_AGENT,
     alert_text,
     page_url,
     parse_slots,
@@ -28,6 +26,7 @@ from slotwatch.core import (  # noqa: E402
     slot_summary,
     speech_safe,
 )
+from tests import samples  # noqa: E402
 
 MIN = 60_000
 T0 = int(datetime(2030, 1, 1, 12, 0, 0, tzinfo=timezone.utc).timestamp() * 1000)
@@ -40,10 +39,9 @@ TARGET: dict = {}
 
 
 def _get(slug: str) -> str:
-    req = urllib.request.Request(page_url(slug), headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        assert r.status == 200, f"{slug} page should load"
-        return r.read().decode("utf-8")
+    status, html = samples.get(page_url(slug))
+    assert status == 200, f"{slug} page should load (HTTP {status})"
+    return html
 
 
 def setUpModule():

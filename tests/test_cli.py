@@ -1,7 +1,7 @@
 """CLI tests: no Cloudflare deploy, no real calls or messages.
 
-Twilio, Telegram and Cloudflare only ever see fake credentials here, and checkvisaslots is
-read like a browser would. HOME / XDG_CONFIG_HOME point at a temp dir, so a real saved
+Twilio, Telegram and Cloudflare only ever see fake credentials here, and checkvisaslots pages
+come from tests/samples.py. HOME / XDG_CONFIG_HOME point at a temp dir, so a real saved
 Cloudflare token is never read or written.
 
     python3 -m unittest tests.test_cli -v
@@ -33,6 +33,7 @@ if ROOT not in sys.path:
 from slotwatch import cli  # noqa: E402
 from slotwatch import cloudflare as cf  # noqa: E402
 from slotwatch.core import CLI  # noqa: E402
+from tests import samples  # noqa: E402
 
 # Every environment variable the CLI reads; tests start with none of them set.
 CLI_ENV = [
@@ -174,13 +175,16 @@ class InProcessTests(TempHome, unittest.TestCase):
             self.rejects(lambda: cli.choose_messages({}, None), "must be one of")
 
     def test_watch_settings_from_env_two_visa_types(self):
-        with self.env(VISA_TYPES="h-1b-regular,h-4-regular", WATCH="all", REPEAT_GAP_MIN="0"):
+        with (
+            self.env(VISA_TYPES="h-1b-regular,h-4-regular", WATCH="all", REPEAT_GAP_MIN="0"),
+            mock.patch.object(cli, "http", samples.cli_http),
+        ):
             self.assertEqual(
                 cli.choose_watch({}), {"visaTypes": "h-1b-regular,h-4-regular", "watch": "", "repeatGap": 0}
             )
 
     def test_unknown_visa_type_is_refused_with_suggestions(self):
-        with self.env(VISA_TYPES="h-9z-regular"):
+        with self.env(VISA_TYPES="h-9z-regular"), mock.patch.object(cli, "http", samples.cli_http):
             self.rejects(lambda: cli.choose_watch({}), r"isn't a visa type.*Did you mean: h-1b-regular")
 
     def test_no_terminal_and_no_yes_refuses_to_guess(self):
